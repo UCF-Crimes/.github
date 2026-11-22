@@ -11,3 +11,7 @@ UCF Crimes is an independent project that makes campus incident reports easier t
 ## Follow UCF Crimes
 
 [Discord](https://discord.gg/NEEbsbu8Np) · [Instagram](https://www.instagram.com/ucfcrimes) · [X](https://x.com/UCFCrimes)
+
+## Credits
+
+Created by Ethan Frakes, Jack Sweeney, and Maverick Reynolds.
